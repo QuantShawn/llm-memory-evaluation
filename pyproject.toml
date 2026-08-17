@@ -1,0 +1,9 @@
+[project]
+name = "llm-memory-taxonomy-benchmark"
+version = "0.1.0"
+description = "Deterministic offline benchmark for LLM memory-management mechanisms"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
